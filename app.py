@@ -48,5 +48,4 @@ def add_security_headers(response):
     return response
 
 if __name__ == "__main__":
-    # Teaching setting: debug mode and all-interfaces binding are fixed in G6.
-    app.run(host="0.0.0.0", port=5000, debug=True)
+    app.run(host="127.0.0.1", port=5000)
